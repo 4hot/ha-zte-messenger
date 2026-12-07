@@ -1,0 +1,8 @@
+# Development and offline model tests only. No Home Assistant or router dependency.
+mypy>=1.15,<2
+pip-tools>=7.4,<8
+pytest>=8.3,<10
+pytest-cov>=6,<8
+pytest-socket>=0.7,<1
+ruff>=0.9,<1
+

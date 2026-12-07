@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Выбор ZTE NG Router",
+        "description": "Укажите роутер, SMS которого нужно показывать.",
+        "data": {"zte_entry_id": "Экземпляр ZTE NG Router"}
+      },
+      "entities": {
+        "title": "Сущности получения и отправки SMS",
+        "description": "Выберите три существующие сущности ZTE NG Router. Полный список SMS берётся из уже работающего координатора этой интеграции.",
+        "data": {
+          "sensor_entity": "Сенсор Latest SMS",
+          "text_entity": "Поле составления SMS",
+          "button_entity": "Кнопка отправки SMS"
+        }
+      }
+    },
+    "error": {
+      "invalid_router": "Неверный роутер",
+      "invalid_entities": "Сущности SMS не принадлежат выбранному роутеру"
+    },
+    "abort": {
+      "zte_not_installed": "Сначала добавьте ZTE NG Router",
+      "sms_entities_missing": "Включите сущности Latest SMS, SMS compose и Send SMS в ZTE NG Router",
+      "already_configured": "Этот роутер уже добавлен в мессенджер"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Привязка SMS-сущностей",
+        "data": {
+          "sensor_entity": "Сенсор Latest SMS",
+          "text_entity": "Поле составления SMS",
+          "button_entity": "Кнопка отправки SMS"
+        }
+      }
+    },
+    "error": {"invalid_entities": "Сущности SMS не принадлежат выбранному роутеру"},
+    "abort": {"sms_entities_missing": "Включите сущности SMS в ZTE NG Router"}
+  }
+}

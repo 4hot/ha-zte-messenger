@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Choose ZTE NG Router",
+        "description": "Select the ZTE router whose SMS you want to manage.",
+        "data": {"zte_entry_id": "ZTE NG Router instance"}
+      },
+      "entities": {
+        "title": "SMS source and send entities",
+        "description": "Select existing ZTE NG Router entities. Messages are read from this router's existing coordinator.",
+        "data": {
+          "sensor_entity": "Latest SMS sensor",
+          "text_entity": "SMS compose text entity",
+          "button_entity": "Send SMS button"
+        }
+      }
+    },
+    "error": {
+      "invalid_router": "Invalid ZTE router",
+      "invalid_entities": "SMS entities do not belong to the selected router"
+    },
+    "abort": {
+      "zte_not_installed": "Add ZTE NG Router first",
+      "sms_entities_missing": "Enable the Latest SMS, SMS compose and Send SMS entities in ZTE NG Router",
+      "already_configured": "This router is already configured in SMS Messenger"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "SMS entity mapping",
+        "data": {
+          "sensor_entity": "Latest SMS sensor",
+          "text_entity": "SMS compose text entity",
+          "button_entity": "Send SMS button"
+        }
+      }
+    },
+    "error": {"invalid_entities": "SMS entities do not belong to the selected router"},
+    "abort": {"sms_entities_missing": "Enable the SMS entities in ZTE NG Router"}
+  }
+}

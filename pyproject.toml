@@ -1,0 +1,27 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib --strict-config --strict-markers --disable-socket --allow-unix-socket"
+filterwarnings = ["error"]
+
+[tool.coverage.run]
+branch = true
+include = ["custom_components/zte_sms_messenger/model.py"]
+relative_files = true
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 95
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+files = ["custom_components/zte_sms_messenger/model.py"]
+follow_imports = "skip"
+

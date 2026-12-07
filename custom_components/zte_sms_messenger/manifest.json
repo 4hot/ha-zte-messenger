@@ -1,0 +1,24 @@
+{
+  "domain": "zte_sms_messenger",
+  "name": "ZTE SMS Messenger",
+  "after_dependencies": [
+    "zte_ng_router"
+  ],
+  "codeowners": [
+    "@4hot"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "frontend",
+    "http",
+    "panel_custom",
+    "websocket_api",
+    "persistent_notification"
+  ],
+  "documentation": "https://github.com/4hot/ha-zte-messenger",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/4hot/ha-zte-messenger/issues",
+  "requirements": [],
+  "version": "0.1.10"
+}
