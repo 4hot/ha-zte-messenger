@@ -2,6 +2,8 @@
 
 Read and send SMS from the Home Assistant sidebar using a ZTE router. The messenger groups messages by number, archives them in Home Assistant and notifies you when a new incoming message is imported.
 
+![ZTE SMS Messenger sidebar in Home Assistant](docs/images/zte-sms-messenger.webp)
+
 ## Required integration
 
 Install and configure [ZTE NG Router by rosenrot00](https://github.com/rosenrot00/ha-zte-ng-router) first. Use a router and firmware that expose SMS through that integration. Check that SMS works there before adding the messenger.
